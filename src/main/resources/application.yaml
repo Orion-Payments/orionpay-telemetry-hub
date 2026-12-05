@@ -1,0 +1,8 @@
+spring:
+  rabbitmq:
+    host: localhost  # Ajuste para o host do RabbitMQ
+    port: 5672
+    username: ${RABBITMQ_USERNAME:guest}
+    password: ${RABBITMQ_PASSWORD:guest}
+server:
+  port: 8081  # Porta do serviço
